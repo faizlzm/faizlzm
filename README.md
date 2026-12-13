@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/banner.svg" alt="Ahmad Faiz Ali Azmi — Data Analyst and Web Developer" width="100%" />
   <br />
-  <img src="assets/focus.gif" alt="Focus areas: data analytics, business intelligence, data storytelling, dashboards, and web development" width="80%" />
+  <img src="assets/focus.gif" alt="Focus areas: data analytics, business intelligence, data storytelling, dashboards, and web development" width="50%" />
   <br />
   <a href="https://faizlzm-portofolio.vercel.app/"><img src="assets/portfolio.svg" alt="Portfolio" height="36" /></a>
   <a href="https://www.linkedin.com/in/ahmad-faiz-ali-azmi/"><img src="assets/linkedin.svg" alt="LinkedIn" height="36" /></a>
