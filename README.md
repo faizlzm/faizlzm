@@ -3,7 +3,7 @@
   <br />
   <img src="assets/focus.gif" alt="Focus areas: data analytics, business intelligence, data storytelling, dashboards, and web development" width="80%" />
   <br />
-  <a href="https://faizlzm-portofolio.vercel.app/"><img src="assets/portfolio.svg" alt="Portfolio" height="36" /></a>
+  <a href="https://faizlzm.com/"><img src="assets/portfolio.svg" alt="Portfolio" height="36" /></a>
   <a href="https://www.linkedin.com/in/ahmad-faiz-ali-azmi/"><img src="assets/linkedin.svg" alt="LinkedIn" height="36" /></a>
   <a href="https://github.com/faizlzm?tab=repositories"><img src="assets/github.svg" alt="GitHub repositories" height="36" /></a>
 </div>
@@ -60,37 +60,6 @@ My goal is to bridge the gap between data, technology, and real-world problems t
   <img src="assets/github.svg" alt="GitHub" height="36" />
   <img src="assets/skills/pycharm.svg" alt="PyCharm" height="36" />
 </p>
-
-## 📂 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/projects/demographics.svg" alt="Concept illustration for Employee Demographics Dashboard" width="100%" />
-      <h3>Employee Demographics Dashboard</h3>
-      <p>Interactive workforce analytics to explore employee characteristics and support demographic reporting and workforce planning.</p>
-      <p><code>Python</code> <code>Pandas</code> <code>Streamlit</code></p>
-      <sub>Work-related project · Details not publicly shared</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/projects/hotel-booking.svg" alt="Concept illustration for Hotel Booking Analysis" width="100%" />
-      <h3>Hotel Booking Analysis</h3>
-      <p>Exploratory analysis of reservation patterns, cancellations, no-shows, and potential revenue risk to inform business decisions.</p>
-      <p><code>Python</code> <code>Pandas</code> <code>Power BI</code></p>
-      <a href="https://github.com/faizlzm?tab=repositories">Browse public repositories ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <img src="assets/projects/portfolio.svg" alt="Concept illustration for Personal Portfolio Website" width="50%" />
-      <h3>Personal Portfolio Website</h3>
-      <p>A personal platform to showcase my background, technical skills, and selected projects. A new Laravel-based version is currently in development.</p>
-      <a href="https://faizlzm-portofolio.vercel.app/">Visit live portfolio ↗</a>
-    </td>
-  </tr>
-</table>
-
-<sub>Project covers are original conceptual illustrations, not screenshots or actual project data.</sub>
 
 ## 📊 GitHub Activity
 
